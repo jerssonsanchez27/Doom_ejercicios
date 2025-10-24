@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>Manejo del DOM — Ejercicios</h1>
+
+  <!-- EJERCICIO 1: Lista de tareas -->
+  <section>
+    <h2>Ejercicio 1 — Lista de tareas</h2>
+    <input id="task-input" type="text" placeholder="Escribe una tarea...">
+    <button id="add-task-btn">Agregar tarea</button>
+    <p id="task-error" style="color:red;"></p>
+    <ul id="task-list"></ul>
+  </section>
+
+  <!-- EJERCICIO 2: Contador -->
+  <section>
+    <h2>Ejercicio 2 — Contador interactivo</h2>
+    <button id="decrement">−</button>
+    <span id="counter">0</span>
+    <button id="increment">+</button>
+    <button id="reset">Reset</button>
+  </section>
+
+  <!-- EJERCICIO 3: Catálogo dinámico -->
+  <section>
+    <h2>Ejercicio 3 — Catálogo dinámico</h2>
+    <input id="filter-input" type="text" placeholder="Filtrar productos por nombre...">
+    <p>Carrito: <span id="cart-count">0</span></p>
+    <div id="no-match" style="display:none;">No se encontraron productos.</div>
+    <div id="products"></div>
+  </section>
+
+  <script src="index.js"></script>
+</body>
+</html>
